@@ -1,0 +1,8 @@
+{
+  "name": "Lightweight Agentic PMS",
+  "description": "轻量级 AI 驱动项目管理系统前端看板 (Lightweight AI-driven Project Management System Kanban)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
